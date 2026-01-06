@@ -1,0 +1,5 @@
+{
+    "__comment": "SPDX-License-Identifier: AGPL-3.0-or-later",
+    "mov": ["video/quicktime"],
+    "exr": ["image/x-exr"]
+}
